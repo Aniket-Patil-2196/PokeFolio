@@ -1,36 +1,44 @@
 
-const menuIcon = document.querySelector('.menu-icon');
+const menuTriggers = document.querySelectorAll('.menu-icon');
+const menuBall = document.querySelector('img.menu-icon');
 const menuList = document.querySelector('.menu-ls');
 const menuContent = document.querySelector('.menu-ls ul');
 const pikachuImg = document.querySelector('.hi-pikachu');
+const menuLinks = document.querySelectorAll('.menu-ls ul li a');
 
 let isOpen = false;
+let menuTimer = null;
 
-menuIcon.addEventListener('click', () => {
-    // Rotate icon
-    menuIcon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(360deg)';
-
-    if (!isOpen) {
-        // Slide down the menu
-        menuList.classList.add('menu-open');
-
-        // After sliding down, show the content
-        setTimeout(() => {
-            menuContent.style.opacity = '1';
-            pikachuImg.style.opacity = '1';
-        }, 2000); // Delay matches the menu slide time
-    } else {
-        // Hide content first
-        menuContent.style.opacity = '0';
-        pikachuImg.style.opacity = '0';
-
-        // Then slide up the menu after fade out
-        setTimeout(() => {
-            menuList.classList.remove('menu-open');
-        }, 1000); // Matches the fade-out duration
+function setMenuState(open) {
+    isOpen = open;
+    if (menuTimer) clearTimeout(menuTimer);
+    if (menuBall) {
+        menuBall.style.transform = isOpen ? 'rotate(360deg)' : 'rotate(0deg)';
     }
 
-    isOpen = !isOpen;
+    if (isOpen) {
+        menuList.classList.add('menu-open');
+        menuTimer = setTimeout(() => {
+            menuContent.style.opacity = '1';
+            pikachuImg.style.opacity = '1';
+        }, 400);
+    } else {
+        menuContent.style.opacity = '0';
+        pikachuImg.style.opacity = '0';
+        menuTimer = setTimeout(() => {
+            menuList.classList.remove('menu-open');
+        }, 250);
+    }
+}
+
+menuTriggers.forEach(trigger => {
+    trigger.addEventListener('click', () => setMenuState(!isOpen));
+});
+
+menuLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        if (isOpen) setMenuState(false);
+    });
 });
 
 
@@ -40,15 +48,9 @@ AOS.init({
   duration: 800,
   once: false,
   easing: 'ease-in-out',
-  offset: 100,
+  offset: 80,
   useClassNames: true,      // Adds `aos-animate` class
   animatedClassName: 'aos-animate'
-});
-
-AOS.init({
-  duration: 800,
-  easing: 'ease-in-out',
-  once: false
 });
 
 

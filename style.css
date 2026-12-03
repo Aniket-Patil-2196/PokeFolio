@@ -37,11 +37,18 @@
 
 /* ===================================================================BODY====================================================================== */
 
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
 body {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    width: 100%;
+    overflow-x: hidden;
     font-family: 'Press Start 2P', cursive;
     background-color: #121212;
     background-image: linear-gradient(90deg, rgba(255, 0, 0, 0.25) 1px, transparent 1px),
@@ -95,6 +102,7 @@ header {
     gap: 5px;
     position: relative;
     margin-left: 80px;
+    z-index: 1001;
 }
 
 .menu img {
@@ -102,12 +110,14 @@ header {
     width: 50px;
     position: relative;
     cursor: pointer;
-    transition: transform 2s ease-in-out;
+    transition: transform 0.6s ease-in-out;
+    z-index: 1002;
 }
 
 .menu p {
     position: relative;
     cursor: pointer;
+    z-index: 1002;
 }
 
 /* Slide-down menu */
@@ -118,12 +128,16 @@ header {
     justify-content: center;
     flex-direction: column;
     position: absolute;
-    height: 650px;
-    width: 225px;
+    height: 540px;
+    width: 230px;
     background-color: #4CAF50;
-    opacity: 0.95;
-    top: -575px;
-    transition: top 2s ease-in-out;
+    opacity: 0.96;
+    top: -600px;
+    z-index: 1000;
+    border-radius: 0 0 16px 16px;
+    border: 3px solid #1b5e20;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+    transition: top 0.5s ease-in-out;
 }
 
 /* Menu becomes visible by changing top */
@@ -133,15 +147,18 @@ header {
 }
 
 .menu-ls ul li {
-    width: 80%;
-    margin: 10px;
+    width: 85%;
+    margin: 8px;
     border: 2px solid black;
     padding: 10px;
     cursor: pointer;
+    text-align: center;
+    font-size: 0.8rem;
+    background-color: rgba(0, 0, 0, 0.12);
 }
 
 .menu-ls ul {
-    margin-top: 20px;
+    margin-top: 60px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -149,15 +166,15 @@ header {
     width: 100%;
     list-style: none;
     opacity: 0;
-    transition: opacity 1s ease-in-out;
+    transition: opacity 0.3s ease-in-out;
 }
 
 .hi-pikachu {
     position: relative;
-    bottom: -100px;
-    right: 20px;
+    bottom: -20px;
+    right: 0;
     opacity: 0;
-    transition: opacity 1s ease-in-out;
+    transition: opacity 0.3s ease-in-out;
 }
 
 .hi-pikachu img {
@@ -198,29 +215,30 @@ section {
 /* =============================================================About Me sec==================================================================== */
 
 .about {
-    padding: 40px 20px;
+    padding: 40px 28px;
     background-color: #1e1e1e;
     color: #ffffff;
     border-radius: 16px;
-    width: 80%;
+    width: min(92%, 1040px);
+    margin: 80px auto;
     box-shadow: 0 8px 25px rgba(255, 0, 0, 0.2);
     border: 2px solid #ff1744;
     font-family: 'Press Start 2P', cursive;
 }
 
 .about h2 {
-    font-size: 1.5rem;
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
     text-align: center;
     color: #ff5252;
     /* Pokéball red */
-    margin-bottom: 20px;
+    margin-bottom: 24px;
     text-shadow: 2px 2px #000;
 }
 
 .about-content p {
-    font-size: 0.9rem;
-    line-height: 1.7;
-    margin-bottom: 15px;
+    font-size: 0.85rem;
+    line-height: 1.85;
+    margin-bottom: 16px;
     color: #eee;
     text-align: justify;
 }
@@ -233,13 +251,17 @@ section {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 50px;
+    padding: 0 16px;
+    margin: 80px auto;
 }
 
 /* Trainer Image */
 .skill .trainer-img {
-    width: 18rem;
-    height: 300px;
+    width: min(18rem, 100%);
+    height: auto;
+    max-height: 280px;
+    object-fit: contain;
+    margin-bottom: 24px;
 }
 
 /* Skills Section Box */
@@ -248,12 +270,12 @@ section {
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    padding: 40px 20px;
+    padding: 40px 24px;
     background-color: #1e1e1e;
     color: #ffffff;
     border-radius: 16px;
-    width: 90%;
-    max-width: 900px;
+    width: min(92%, 1040px);
+    margin: 0 auto;
     box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
     border: 2px solid #ff1744;
 }
@@ -261,26 +283,26 @@ section {
 /* Heading */
 .skills h2 {
     text-align: center;
-    font-size: 2rem;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
     color: #ff5252;
-    margin-bottom: 30px;
+    margin-bottom: 24px;
     text-shadow: 2px 2px 0 #000;
 }
 
 /* Skill Cards Grid */
 .skills-grid {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
     gap: 20px;
+    width: 100%;
 }
 
 /* Skill Card Styles */
 .skill-card {
-    width: 20%;
+    width: 100%;
     background: #2c2c2c;
     color: #fff;
-    padding: 20px 10px;
+    padding: 20px 12px;
     border-radius: 16px;
     text-align: center;
     box-shadow: 0 4px 12px rgba(255, 0, 0, 0.1);
@@ -290,6 +312,10 @@ section {
     perspective: 1000px;
     border: 2px solid #ff1744;
     cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 /* Weighted Hover Effect (press where hovered) */
@@ -401,15 +427,16 @@ section {
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 50px;
+    width: 100%;
+    padding: 0 16px;
+    margin: 80px auto;
 }
 
 .projects {
-    width: 80%;
-    padding: 40px 20px;
+    width: min(92%, 1040px);
+    padding: 40px 24px;
     background-color: #1e1e1e;
     color: #ffffff;
-    /* max-width: 1000px; */
     margin: 0 auto;
     border-radius: 16px;
     box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
@@ -418,17 +445,17 @@ section {
 
 .projects h2 {
     text-align: center;
-    font-size: 1.8rem;
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
     color: #ff5252;
-    margin-bottom: 30px;
+    margin-bottom: 24px;
     text-shadow: 2px 2px #000;
     font-family: 'Press Start 2P', cursive;
 }
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+    gap: 24px;
 }
 
 .project-card {
@@ -691,14 +718,15 @@ section {
 
 /*  */
 .card-container {
-    width: 80%;
-    height: 700px;
+    width: min(92%, 1040px);
+    height: auto;
+    margin: 80px auto 0;
     perspective: 1000px;
 }
 
 .card {
     width: 100%;
-    height: 600px;
+    height: 540px;
     position: relative;
     transform-style: preserve-3d;
     transition: transform 0.8s;
@@ -779,6 +807,14 @@ section {
     justify-content: flex-start;
     width: 825px;
     height: 500px;
+    margin: 10px auto 40px;
+    transition: transform 1.4s ease;
+}
+
+@media (min-width: 1050px) {
+    .main:not(.pokedex-open) {
+        transform: translateX(212px);
+    }
 }
 
 .left {
@@ -942,12 +978,13 @@ section {
     background-color: #92B07C;
     border: 5px inset gray;
     display: flex;
-    justify-content: center;
+    justify-content: safe center;
     flex-direction: column;
     font-family: 'Press Start 2P', cursive;
     padding: 15px;
     font-size: 12px;
     text-align: left;
+    overflow-y: auto;
 }
 
 /* =========================================================easter egg======================================================================= */
@@ -1022,16 +1059,19 @@ section {
 /* About Me */
 
 .about-section {
-    height: 100%;
+    flex: 1;
+    min-height: 0;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 8px;
 }
 
 #trainer-avatar {
-    height: 100%;
-    width: 100%;
+    max-height: 115px;
+    width: auto;
+    object-fit: contain;
 }
 
 #trainer-dialogue {
@@ -1051,24 +1091,30 @@ section {
     justify-content: center;
     flex-wrap: wrap;
     width: 100%;
-    height: 100%;
-    gap: 2px;
+    flex: 1;
+    min-height: 0;
+    gap: 4px;
+    margin-top: 6px;
 }
 
 .logos {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-wrap: wrap;
-    width: 30%;
-    height: 50%;
-    font-size: 8px;
+    flex-direction: column;
+    width: 31%;
+    height: 46%;
+    font-size: 7.5px;
     border: 2px solid black;
+    padding: 2px;
+    text-align: center;
 }
 
 .logos img {
-    width: 100%;
-    height: 50%;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    margin-bottom: 2px;
 }
 
 .textproperty {
@@ -1085,9 +1131,11 @@ section {
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    height: 100%;
+    flex: 1;
+    min-height: 0;
     width: 100%;
-    margin-top: 10px;
+    margin-top: 6px;
+    gap: 2px;
 }
 
 .proj {
@@ -1166,6 +1214,7 @@ section {
 .btn-l {
     height: 40px;
     width: 40px;
+    padding: 0;
     background-color: #4CAF50;
     border: 3px inset #2b672d;
     border-radius: 5px;
@@ -1175,6 +1224,7 @@ section {
 .btn {
     height: 40px;
     width: 40px;
+    padding: 0;
     background-color: #4CAF50;
     border: 3px inset #2b672d;
     border-radius: 5px;
@@ -1203,6 +1253,7 @@ section {
     justify-content: center;
     height: 50px;
     width: 50px;
+    padding: 0;
     background-color: #9C27B0;
     border: 3px inset #691977;
     border-radius: 50%;

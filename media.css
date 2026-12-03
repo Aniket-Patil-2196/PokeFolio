@@ -1,186 +1,510 @@
-@media (max-width: 480px) {
+@media (max-width: 900px) {
 
-    .body {
-        height: 100vh;
-        width: 100vw;
-    }
-
-    .menu-ls {
-        width: 125px;
-        /* z-index: 1000; */
+    /* ======================== Header & Slide-Down Menu ======================== */
+    header {
+        height: 88px;
+        padding: 12px 16px;
+        margin-bottom: 12px;
     }
 
     .menu {
-        margin-left: 30px;
+        margin-left: 8px;
         font-size: 10px;
-        z-index: 1001;
     }
 
-    .menu p {
-        z-index: 1001;
+    .menu-ls {
+        left: -16px;
+        width: min(230px, 76vw);
+        height: auto;
+        padding: 84px 14px 20px;
+        top: -520px;
     }
 
-    .hi-pikachu {
-        top: 0;
+    .menu-open {
+        top: -20px;
     }
 
     .menu-ls ul {
-        margin-top: 50px;
+        margin-top: 0;
     }
 
-    header {
-        justify-content: space-between;
+    .menu-ls ul li {
+        width: 100%;
+        margin: 6px 0;
+        padding: 10px 8px;
+        font-size: 0.72rem;
     }
 
-    /* ============================pokedex========================== */
+    .hi-pikachu {
+        bottom: 0;
+        margin-top: 12px;
+    }
 
+    .hi-pikachu img {
+        height: 95px;
+        width: auto;
+    }
+
+    .control-panal {
+        width: auto;
+    }
+
+    /* ======================== Mobile / Tablet Clamshell Pokédex ======================== */
     .main {
-        margin-top: 100px;
-        width: 90%;
-        margin-bottom: 430px;
-        margin-left: 10px;
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        width: min(92%, 420px);
+        height: auto;
+        margin: 8px auto 48px;
     }
 
     .left {
         width: 100%;
-        border-radius: 16px;
+        height: auto;
+        min-height: 430px;
+        padding-bottom: 18px;
+        border-radius: 20px;
+        border-width: 8px;
+    }
+
+    .main.pokedex-open .left {
+        border-radius: 20px 20px 10px 10px;
+    }
+
+    .lights-box {
+        height: 46px;
+    }
+
+    .display-border {
+        width: 88%;
+        height: 185px;
+        margin-top: 16px;
+    }
+
+    .display {
+        width: 92%;
+        height: 90%;
+        padding: 10px;
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .textproperty,
+    #left-text {
+        font-size: 9px;
+        line-height: 1.45;
+    }
+
+    .proj {
+        font-size: 8px;
+        line-height: 1.2;
+    }
+
+    .logos {
+        font-size: 6.5px;
+    }
+
+    .logos img {
+        width: 20px;
+        height: 20px;
+    }
+
+    #trainer-avatar {
+        max-height: 90px;
+    }
+
+    #trainer-dialogue {
+        font-size: 8px;
+        line-height: 1.4;
+    }
+
+    .controls {
+        width: 88%;
+        height: auto;
+        margin-top: 16px;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .nav-btn {
+        width: 126px;
+        height: 126px;
+        gap: 6px;
+    }
+
+    .lef-rig-btn {
+        height: 36px;
+        gap: 42px;
+    }
+
+    .btn,
+    .btn-l {
+        width: 36px;
+        height: 36px;
+    }
+
+    .controls-right {
+        gap: 10px;
+    }
+
+    .ab-btn {
+        width: auto;
+        height: auto;
+        gap: 14px;
+    }
+
+    .sel-btn {
+        width: 44px;
+        height: 44px;
+        margin-top: 0;
+        font-size: 11px;
+    }
+
+    .speaker {
+        width: 90px;
+        height: 38px;
+        margin-bottom: 0;
     }
 
     .hinge {
         display: none;
     }
 
+    .main.pokedex-open .hinge {
+        display: block;
+        width: 92%;
+        height: 18px;
+        background: linear-gradient(to right, #8B0000, #B71C1C, #D32F2F, #B71C1C, #8B0000);
+        border: 2px solid #212121;
+        border-radius: 6px;
+        margin: -2px 0;
+        z-index: 3;
+    }
+
+    .right-container {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 5;
+    }
+
+    .main.pokedex-open .right-container {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: auto;
+        z-index: 2;
+    }
+
     .right {
-        transform-origin: bottom center;
-        flex-direction: column-reverse;
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        transform: none;
+        display: block;
     }
 
     .right-open {
-        transform: rotateX(-180deg);
-
-    }
-
-    .right-back {
-        flex-direction: column-reverse;
-    }
-
-    .right-front,
-    .right-back {
-        border-radius: 0px;
-        width: 370px;
-        border-bottom-left-radius: 16px;
-        border-bottom-right-radius: 16px;
+        transform: none;
+        height: auto;
     }
 
     .right-panels {
-        width: 345px;
-        right: -24px;
+        position: relative;
+        width: 100%;
+        height: 100%;
+        backface-visibility: visible;
+    }
+
+    .right-front {
+        border-radius: 20px;
+        border-width: 8px;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+    }
+
+    .main.pokedex-open .right-front {
+        display: none;
     }
 
     .open-btn {
+        margin-top: 0;
+        width: 72px;
+        height: 72px;
         display: flex;
         align-items: center;
         justify-content: center;
-        width: 100%;
-        margin-top: 0;
+        background: rgba(0, 0, 0, 0.2);
+        border: 3px solid #8B0000;
+        border-radius: 50%;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
     }
 
-    .open-svg {
-        align-self: center;
-        justify-self: center;
+    .open-svg,
+    #open-btn {
+        width: 38px;
+        height: 38px;
         transform: rotate(90deg);
-        margin-bottom: auto;
-        margin-top: 0;
+    }
+
+    .notch {
+        position: absolute;
+        bottom: 20px;
+        margin: 0;
+    }
+
+    .right-back {
+        display: none;
+    }
+
+    .main.pokedex-open .right-back {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        width: 100%;
+        height: auto;
+        transform: none;
+        border-width: 8px;
+        border-radius: 10px 10px 20px 20px;
+        padding: 18px 14px 20px;
+        gap: 16px;
+    }
+
+    .display-border-right {
+        width: 92%;
+        height: 240px;
+        margin: 0;
     }
 
     .display-right {
-        transform: rotate(180deg);
+        width: 94%;
+        height: 92%;
+        transform: none;
+        font-size: 9.5px;
+        line-height: 1.5;
     }
 
     .buttons {
-        flex-direction: row-reverse;
-        transform: rotate(180deg);
+        width: 92%;
+        height: 44px;
+        gap: 14px;
+        transform: none;
+        flex-direction: row;
     }
 
-    /* about */
+    .btn-right {
+        flex: 1;
+        width: auto;
+        height: 44px;
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+
+    /* ======================== Sections ======================== */
+    .about,
+    .skills,
+    .projects,
+    .card-container {
+        width: 92%;
+    }
 
     .about {
-        width: 90%;
-    }
-
-    .about h2 {
-        /* font-size: 1rem; */
+        margin: 56px auto;
+        padding: 28px 18px;
     }
 
     .about-content p {
-        font-size: 0.5rem;
+        font-size: 0.76rem;
+        line-height: 1.75;
+        text-align: left;
     }
 
-    /* skills */
     .skill {
-        flex-direction: column;
+        margin: 56px auto;
         padding: 0;
     }
 
     .skills {
-        width: 90%;
+        padding: 28px 16px;
     }
 
-    .skills h2 {
-        font-size: 1.5rem;
+    .skills-grid {
+        grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+        gap: 14px;
     }
-
-    .skill-card {
-        width: 40%;
-    }
-
-    .skill-card p {
-        font-size: 10px;
-    }
-
-    /* proj */
 
     .project-sec {
-        margin: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-direction: column;
-        width: 90%;
-        margin-bottom: 100px;
+        margin: 56px auto;
+        padding: 0;
     }
 
     .projects {
-        width: 90%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        padding: 28px 16px;
+    }
+
+    .projects .trainer-img,
+    .skill .trainer-img {
+        width: 190px;
+        height: auto;
+        max-height: 220px;
+        margin-bottom: 20px;
+    }
+
+    /* ======================== Journey Map ======================== */
+    .card-container {
+        margin: 56px auto 0;
+    }
+
+    .card {
+        height: 430px;
+    }
+
+    .journey {
         flex-direction: column;
+        padding: 16px;
+        gap: 12px;
     }
 
-    .projects h2 {
-        font-size: 1.5rem;
-        margin: 0;
+    .main-cont {
+        width: 100%;
+        height: auto;
+        flex: 1;
     }
 
-    .project-info h3 {
-        font-size: 0.8rem;
+    .journey .trainer-img {
+        width: auto;
+        height: 95px;
     }
 
-    .project-info p {
-        font-size: 0.5rem;
+    .click-spot {
+        width: 30px;
+        height: 30px;
     }
 
-    .project-info a {
-        font-size: 0.5rem;
+    .click-spot.open {
+        width: min(210px, 78%);
+        height: auto;
+        min-height: 100px;
+        left: 50% !important;
+        top: 50% !important;
+        transform: translate(-50%, -50%);
     }
 
-    /* journey */
-
-    .card:active{
+    .card:active {
         transform: rotateY(180deg);
     }
 
+    .footer {
+        margin-top: 64px;
+        padding: 24px 16px;
+    }
+}
 
+@media (max-width: 540px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
 
+    .skill-card {
+        padding: 16px 8px;
+    }
+
+    .skill-card img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .skill-card p {
+        font-size: 0.68rem;
+        line-height: 1.4;
+    }
+
+    .project-info {
+        padding: 16px;
+    }
+
+    .project-info h3 {
+        font-size: 0.9rem;
+    }
+
+    .project-info p {
+        font-size: 0.72rem;
+        line-height: 1.65;
+    }
+
+    .project-links a {
+        font-size: 0.75rem;
+    }
+
+    .card {
+        height: 360px;
+    }
+
+    .journey .trainer-img {
+        height: 75px;
+    }
+
+    .footer-content p {
+        font-size: 0.62rem;
+        line-height: 1.6;
+    }
+
+    .footer-links {
+        gap: 14px;
+    }
+
+    .footer-links a {
+        font-size: 0.6rem;
+    }
+
+    #pikachu-message {
+        width: 86vw;
+        font-size: 10px;
+        line-height: 1.5;
+    }
+}
+
+@media (max-width: 380px) {
+    .left {
+        min-height: 400px;
+    }
+
+    .display-border {
+        height: 165px;
+    }
+
+    .nav-btn {
+        width: 108px;
+        height: 108px;
+    }
+
+    .lef-rig-btn {
+        gap: 32px;
+        height: 32px;
+    }
+
+    .btn,
+    .btn-l {
+        width: 32px;
+        height: 32px;
+    }
+
+    .sel-btn {
+        width: 38px;
+        height: 38px;
+        font-size: 10px;
+    }
+
+    .speaker {
+        width: 76px;
+        height: 32px;
+    }
 }

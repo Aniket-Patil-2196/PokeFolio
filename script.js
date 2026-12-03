@@ -59,6 +59,7 @@ const portfolioData = {
 };
 
 // Element references
+let pokedexMain = document.querySelector(".main");
 let openBtn = document.querySelector(".open-btn");
 let leftPart = document.querySelector(".right");
 let closeBtn = document.querySelector(".close");
@@ -167,6 +168,7 @@ function stopTyping() {
 
 // on pokedex
 function onPokedex() {
+  if (pokedexMain) pokedexMain.classList.add("pokedex-open");
   leftPart.classList.add("right-open");
   setTimeout(() => lightBlink.classList.add("start-blink"), 1000);
   display.classList.remove("display-none");
@@ -184,6 +186,7 @@ function onPokedex() {
 function closePokedex() {
   aboutMeSound.pause();
   aboutMeSound.currentTime = 0;
+  if (pokedexMain) pokedexMain.classList.remove("pokedex-open");
   leftPart.classList.remove("right-open");
   lightBlink.classList.remove("start-blink");
 
