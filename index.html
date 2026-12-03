@@ -7,16 +7,41 @@
     <title>Pokédex - Portfolio</title>
     <!-- styleSheet -->
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
     <!-- fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
     <!-- logos -->
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <!-- animation -->
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
 
 </head>
 
 <body>
     <header>
-
+        <div class="menu">
+            <div class="menu-ls">
+                <ul>
+                    <li class="normal-button"><a href="#about">About</a></li>
+                    <li class="normal-button"><a href="#skills">skills</a></li>
+                    <li class="normal-button"><a href="#projects">Projects</a></li>
+                    <li class="normal-button"><a href="#journey">Journey</a></li>
+                    <li class="normal-button"><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hi-pikachu">
+                    <img src="assets/img/hi pikachu.gif" alt="hhi">
+                </div>
+            </div>
+            <img class="menu-icon" src="assets/img/pokeball.png" alt="MENU">
+            <p class="menu-icon">MENU</p>
+        </div>
+        <div class="control-panal">
+            <div class="sound"></div>
+            <div class="dark-mode"></div>
+            <div class="profile"></div>
+        </div>
     </header>
     <div class="main">
         <div class="left">
@@ -64,6 +89,8 @@
 
         <div class="hinge"></div>
 
+        <!-- Right side -->
+
         <div class="right-container">
             <div class="right">
                 <div class="right-front right-panels">
@@ -84,12 +111,246 @@
             </div>
         </div>
     </div>
-    <audio id="click-sound" src="assets/sound/SFX_PRESS_AB.wav"
-        preload="auto"></audio>
+
+    <!-- ======================================================about sec================================================================ -->
+
+    <section class="about" id="about" data-aos="fade-up">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p>
+                Hello! I'm a first-year Computer Science student at Tatyasaheb Kore Institute of Engineering &
+                Technology. I’m passionate about building interactive web experiences and currently exploring the
+                exciting world of backend development and full-stack projects.
+            </p>
+            <p>
+                I love merging logic and creativity — just like a great Pokémon battle strategy! My goal is to become a
+                well-rounded developer, capable of crafting smart, user-friendly applications while continuously
+                learning new technologies like AI, cybersecurity, and cloud computing.
+            </p>
+            <p>
+                When I'm not coding, I'm probably leveling up my frontend skills, catching bugs like a true Pokémon
+                trainer, or exploring open-source projects to contribute to the community.
+            </p>
+            <p>
+                I’m actively seeking internships, collaborative opportunities, and mentors who can help me grow into a
+                professional software developer. Let's connect and build something awesome together!
+            </p>
+        </div>
+    </section>
+    <section class="skill" data-aos="fade-up">
+        <section class="skills" id="skills" data-aos="fade-up">
+            <h2>Skills & Tools</h2>
+            <img class="trainer-img" src="assets/img/trainer with badges.png" alt="trainer">
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/icons svg/HTML.svg" alt="HTML">
+                    <p>HTML5</p>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/icons svg/CSS.svg" alt="CSS">
+                    <p>CSS3</p>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/icons svg/JS.svg" alt="JavaScript">
+                    <p>JavaScript (ES6+)</p>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/icons svg/gitHub.svg" alt="GitHub">
+                    <p>Git & GitHub</p>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/icons svg/responsive.svg" alt="Responsive Design">
+                    <p>Responsive Design</p>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/icons svg/figma.svg" alt="Figma">
+                    <p>Figma</p>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/icons svg/react.svg" alt="React">
+                    <p>React.js</p>
+                </div>
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/icons svg/backend.svg" alt="Backend Basics">
+                    <p>Learning Backend</p>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- project -->
+
+    <section class="project-sec">
+        <section class="projects" id="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <img class="trainer-img" src="assets/img/Trainer.png" alt="Trainer">
+
+                <!-- Pokédex Portfolio -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/img/port-scr.png" alt="Pokédex Portfolio">
+                    <div class="project-info">
+                        <h3>Pokédex Portfolio</h3>
+                        <p>A personal portfolio styled like a classic Pokédex. Fully responsive with interactive
+                            animations,
+                            sound effects, dark mode, and hidden Easter eggs.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Aniket-Patil-2196/pokedex-portfolio" target="_blank">🔗 Live</a>
+                            <a href="https://github.com/Aniket-Patil-2196/pokedex-portfolio" target="_blank">💻 Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spotify-like Music Player -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/img/hi pikachu.gif" alt="Music Player">
+                    <div class="project-info">
+                        <h3>Spotify Music Player</h3>
+                        <p>A sleek music player inspired by Spotify UI. Includes play/pause, song seek, playlist toggle,
+                            and
+                            responsive layout with JavaScript functionality.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Aniket-Patil-2196/Spotify-clone-frontend" target="_blank">🔗
+                                Live</a>
+                            <a href="https://github.com/Aniket-Patil-2196/Spotify-clone-frontend" target="_blank">💻
+                                Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tic Tac Toe -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/img/tic.png" alt="Tic Tac Toe Game">
+                    <div class="project-info">
+                        <h3>Tic Tac Toe</h3>
+                        <p>A classic web-based Tic Tac Toe game. Built with HTML, CSS, and JavaScript with clean UI,
+                            turn
+                            indicators, and win/tie detection.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Aniket-Patil-2196/TIC-TAC-TOE-game-JS" target="_blank">🔗
+                                Live</a>
+                            <a href="https://github.com/Aniket-Patil-2196/TIC-TAC-TOE-game-JS" target="_blank">💻
+                                Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rock Paper Scissors -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/img/rock.png" alt="Rock Paper Scissors">
+                    <div class="project-info">
+                        <h3>Rock Paper Scissors</h3>
+                        <p>A fun browser game with score tracking, animations, and logic built purely in vanilla
+                            JavaScript.
+                            Styled with clean responsive CSS.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Aniket-Patil-2196/RockPaperScissorsJS" target="_blank">🔗
+                                Live</a>
+                            <a href="https://github.com/Aniket-Patil-2196/RockPaperScissorsJS" target="_blank">💻
+                                Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Currency Converter -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/img/curr.png" alt="Currency Converter">
+                    <div class="project-info">
+                        <h3>Currency Converter</h3>
+                        <p>A currency conversion tool using real-time exchange rates via API. Features user-friendly UI
+                            and
+                            validation for input.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Aniket-Patil-2196/currency-converter-js" target="_blank">🔗
+                                Live</a>
+                            <a href="https://github.com/Aniket-Patil-2196/currency-converter-js" target="_blank">💻
+                                Code</a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+    </section>
+
+    <!-- ========================================================JOURNEY==================================================================== -->
+
+
+    <div class="card-container">
+        <div class="card">
+            <div class="card-face card-front">
+                <section class="journey front" id="journey" data-aos="fade-up">
+                    <div class="main-cont">
+                        <div class="click-spot" data-message="You clicked spot 1!" style="top: 40px; left: 75px;"></div>
+                        <div class="click-spot" data-message="Here’s spot 2!" style="top: 150px; left: 325px;"></div>
+                        <div class="click-spot" data-message="Welcome to spot 3!" style="top: 372px; left: 110px;">
+                        </div>
+                        <div class="click-spot click4" data-message="Welcome to spot 4!"
+                            style="top: 400px; left: 380px;">
+                        </div>
+
+                        <div class="img">
+                            <img src="assets/img/map2.png" alt="Map">
+                        </div>
+                    </div>
+
+                    <img class="trainer-img" src="assets/img/trainer on cycle.png" alt="TRainer">
+                </section>
+            </div>
+            <div class="card-face card-back">
+                <section class="journey front" id="journey" data-aos="fade-up">
+                    <div class="main-cont">
+                        <div class="click-spot" data-message="You clicked spot 1!" style="top: 40px; left: 75px;"></div>
+                        <div class="click-spot" data-message="Here’s spot 2!" style="top: 150px; left: 325px;"></div>
+                        <div class="click-spot" data-message="Welcome to spot 3!" style="top: 372px; left: 110px;">
+                        </div>
+                        <div class="click-spot click4" data-message="Welcome to spot 4!"
+                            style="top: 400px; left: 380px;">
+                        </div>
+
+                        <div class="img">
+                            <img src="assets/img/map2.png" alt="Map">
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================copyright==================================================================== -->
+
+    <div class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 PokéDex Portfolio. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#journey">Journey</a>
+                <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- ==================================================sound assets====================================================================== -->
+    <audio id="click-sound" src="assets/sound/SFX_PRESS_AB.wav" preload="auto"></audio>
     <audio id="hover-sound" src="https://assets.mixkit.co/sfx/download/mixkit-retro-game-notification-212.wav"
         preload="auto"></audio>
     <audio id="about-me" src="assets/sound/About me (3).wav" preload="auto"></audio>
 
+    <!-- ==============================================easter egg============================================================================= -->
+
+    <!-- Pikachu GIF -->
+    <img src="assets/img/PIKACHU (2).gif" id="pikachu-easter-egg" class="hidden" alt="Running Pikachu">
+
+    <!-- Pikachu Message -->
+    <div id="pikachu-message" class="hidden">🎉 Congrats, Trainer! 🎊<br>You've discovered a hidden Easter egg! 🕵️‍♂️⚡
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="web.js"></script>
     <script src="script.js"></script>
 </body>
 

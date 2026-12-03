@@ -166,6 +166,8 @@ function onPokedex() {
 // close pokedex
 
 function closePokedex() {
+  aboutMeSound.pause();
+  aboutMeSound.currentTime = 0;
   leftPart.classList.remove("right-open");
   lightBlink.classList.remove("start-blink");
 
@@ -602,7 +604,7 @@ const dialogueLines = [
   "VS Code is super effective!",
   "Bug was fixed! It fainted.",
   "You gained 200 XP from debugging.",
-  "Ash Byte used Git Push. It’s super effective!",
+  "Aniket used Git Push. It’s super effective!",
 ];
 
 let dialogueIndex = 0;
@@ -647,5 +649,46 @@ function showAboutMeLeftScreen() {
 
   
 
+/*===================================================easter egg=============================================================== */
 
+document.addEventListener("keydown", function (event) {
+  if (event.key === "p" || event.key === "P") {
+    const pikachu = document.getElementById("pikachu-easter-egg");
+    const message = document.getElementById("pikachu-message");
 
+    // Show Pikachu
+    pikachu.classList.remove("hidden");
+    pikachu.classList.add("pikachu-run");
+
+    // Show Message
+    message.classList.remove("hidden");
+
+    // Cleanup after 6 seconds
+    setTimeout(() => {
+      pikachu.classList.add("hidden");
+      pikachu.classList.remove("pikachu-run");
+      message.classList.add("hidden");
+    }, 6000);
+  }
+});
+
+// for mobial
+
+rightBtn.addEventListener("dblclick" , () => {
+    const pikachu = document.getElementById("pikachu-easter-egg");
+    const message = document.getElementById("pikachu-message");
+
+    // Show Pikachu
+    pikachu.classList.remove("hidden");
+    pikachu.classList.add("pikachu-run");
+
+    // Show Message
+    message.classList.remove("hidden");
+
+    // Cleanup after 6 seconds
+    setTimeout(() => {
+      pikachu.classList.add("hidden");
+      pikachu.classList.remove("pikachu-run");
+      message.classList.add("hidden");
+    }, 6000);
+})
