@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121426"/>
+      <stop offset="100%" stop-color="#1f1a33"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#60a5fa" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <!-- Isometric 3D cube motif -->
+  <polygon points="320,86 392,126 320,166 248,126" fill="#3b82f6" fill-opacity="0.35" stroke="#60a5fa" stroke-width="3"/>
+  <polygon points="248,126 320,166 320,246 248,206" fill="#1d4ed8" fill-opacity="0.4" stroke="#60a5fa" stroke-width="3"/>
+  <polygon points="392,126 320,166 320,246 392,206" fill="#60a5fa" fill-opacity="0.25" stroke="#60a5fa" stroke-width="3"/>
+  <!-- Title & badges -->
+  <text x="320" y="52" text-anchor="middle" fill="#60a5fa" font-family="monospace" font-size="24" font-weight="bold">IEDC TKIET PLATFORM</text>
+  <g font-family="monospace" font-size="14" font-weight="bold">
+    <rect x="96" y="286" width="96" height="30" rx="6" fill="#2c2c2c" stroke="#60a5fa" stroke-width="2"/>
+    <text x="144" y="306" text-anchor="middle" fill="#fff">Next.js</text>
+    <rect x="208" y="286" width="116" height="30" rx="6" fill="#2c2c2c" stroke="#60a5fa" stroke-width="2"/>
+    <text x="266" y="306" text-anchor="middle" fill="#fff">TypeScript</text>
+    <rect x="340" y="286" width="104" height="30" rx="6" fill="#2c2c2c" stroke="#c084fc" stroke-width="2"/>
+    <text x="392" y="306" text-anchor="middle" fill="#fff">Three.js</text>
+    <rect x="460" y="286" width="94" height="30" rx="6" fill="#2c2c2c" stroke="#4CAF50" stroke-width="2"/>
+    <text x="507" y="306" text-anchor="middle" fill="#4CAF50">MongoDB</text>
+  </g>
+</svg>

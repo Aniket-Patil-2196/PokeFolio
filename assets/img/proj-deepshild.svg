@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1226"/>
+      <stop offset="100%" stop-color="#2c1624"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#c084fc" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <!-- Shield -->
+  <path d="M320 82 L404 114 V172 C404 218 366 248 320 264 C274 248 236 218 236 172 V114 Z" fill="#241b35" stroke="#c084fc" stroke-width="4"/>
+  <!-- Inner pixel matrix -->
+  <rect x="292" y="138" width="22" height="22" fill="#ff5252"/>
+  <rect x="326" y="138" width="22" height="22" fill="#c084fc"/>
+  <rect x="292" y="172" width="22" height="22" fill="#4CAF50"/>
+  <rect x="326" y="172" width="22" height="22" fill="#ff5252"/>
+  <!-- Title & badges -->
+  <text x="320" y="52" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="24" font-weight="bold">DEEPSHILD FRAMEWORK</text>
+  <g font-family="monospace" font-size="14" font-weight="bold">
+    <rect x="130" y="286" width="96" height="30" rx="6" fill="#2c2c2c" stroke="#c084fc" stroke-width="2"/>
+    <text x="178" y="306" text-anchor="middle" fill="#fff">Python</text>
+    <rect x="242" y="286" width="120" height="30" rx="6" fill="#2c2c2c" stroke="#ff5252" stroke-width="2"/>
+    <text x="302" y="306" text-anchor="middle" fill="#fff">Deepfake ML</text>
+    <rect x="378" y="286" width="132" height="30" rx="6" fill="#2c2c2c" stroke="#4CAF50" stroke-width="2"/>
+    <text x="444" y="306" text-anchor="middle" fill="#4CAF50">API + Web</text>
+  </g>
+</svg>

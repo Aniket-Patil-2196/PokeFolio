@@ -24,12 +24,28 @@ const portfolioData = {
     title: "Projects",
     items: [
       {
-        name: "Pokédex Portfolio",
-        description: "A creative portfolio styled like a Pokédex, built with HTML, CSS, and JavaScript."
+        name: "MediaSentry",
+        description: "VeriSense AI multimodal deepfake detection system analyzing images and audio using Python, Java, and MySQL."
       },
       {
-        name: "To-Do App",
-        description: "A basic to-do list web app with local storage and dark mode."
+        name: "FloodGuard-App",
+        description: "AI-powered flood detection and prediction platform built with TypeScript, React, Express, and Gemini AI."
+      },
+      {
+        name: "DeepShild",
+        description: "AI framework and API + frontend pipeline to detect deepfake media."
+      },
+      {
+        name: "RuraMind-Ai_Tutor",
+        description: "Multilingual AI tutor for rural education with regional language support, voice interaction, quizzes, and progress tracking."
+      },
+      {
+        name: "TypeLeague",
+        description: "Competitive MERN-stack typing platform with communities, daily challenges, WPM tracking, and gamified XP leaderboards."
+      },
+      {
+        name: "IEDC TKIET",
+        description: "Official IEDC TKIET web platform built with Next.js, TypeScript, Three.js, and MongoDB."
       }
     ]
   },
@@ -507,58 +523,68 @@ Developer by 2026.</p>`
     title: "Projects",
     description: `<h3>🌍 Project Journey — Trainer’s Adventure Log</h3><br>
 
-<h4>📍 Pallet Town – Tic-Tac-Toe</h4><br>
+<h4>📍 MediaSentry (VeriSense AI)</h4><br>
 <p>
-    The journey begins! In the quiet town of Pallet, you built your first project — a tactical battle of Xs and Os. Simple, sharp, and full of logic power.
+    An AI-powered multimodal deepfake detection system that analyzes images and audio to identify potentially manipulated or AI-generated content.
     <br><br>
-    <b>Tech Used:</b> HTML, CSS, JavaScript<br>
-    <b>Learned:</b> Game logic, turn-based state management, UI handling
+    <b>Tech Used:</b> Python, Java, MySQL, CLI<br>
+    <b>Repo:</b> <a href="https://github.com/Aniket-Patil-2196/MediaSentry" target="_blank">GitHub</a>
 </p><br>
 <p>======================</p><br>
 
-<h4>📍 Viridian City – Rock Paper Scissors</h4><br>
+<h4>📍 FloodGuard-App</h4><br>
 <p>
-    First challenge outside your hometown! A game of luck and logic — battling the CPU with a stylish UI and randomized strategy.
+    An AI-powered flood detection and prediction application featuring real-time risk analysis and alert notifications.
     <br><br>
-    <b>Tech Used:</b> HTML, CSS, JavaScript<br>
-    <b>Learned:</b> Randomization, dynamic DOM updates, score tracking
+    <b>Tech Used:</b> TypeScript, React, Express, Gemini AI<br>
+    <b>Repo:</b> <a href="https://github.com/Aniket-Patil-2196/FloodGuard-App" target="_blank">GitHub</a>
 </p><br>
 <p>======================</p><br>
 
-<h4>📍 Cerulean City – Currency Converter</h4><br>
+<h4>📍 DeepShild</h4><br>
 <p>
-    Time to explore the world! In Cerulean, you tamed an external API to convert real-time currencies — perfect for trainers exploring multiple regions.
+    An AI framework to detect deepfake media, combining a Python machine learning inference API with a web frontend.
     <br><br>
-    <b>Tech Used:</b> HTML, CSS, JavaScript, REST API<br>
-    <b>Learned:</b> Fetch API, async/await, data parsing, form validation
+    <b>Tech Used:</b> Python, Machine Learning, API<br>
+    <b>Repo:</b> <a href="https://github.com/Aniket-Patil-2196/DeepShild" target="_blank">GitHub</a>
 </p><br>
 <p>======================</p><br>
 
-<h4>📍 Celadon City – Spotify Clone</h4><br>
+<h4>📍 RuraMind-Ai_Tutor</h4><br>
 <p>
-    The big city of music and design. You created your own sound-based app, giving users a smooth and dynamic listening experience.
+    Multilingual AI Tutor for rural education with regional language support, voice-based interaction, quizzes, doubt solving, simplified study explanations, and learning progress tracking.
     <br><br>
-    <b>Tech Used:</b> HTML, CSS, JavaScript<br>
-    <b>Learned:</b> Audio APIs, responsive UI, media controls, layout scaling
+    <b>Tech Used:</b> JavaScript, Node.js, SQL, Voice AI<br>
+    <b>Repo:</b> <a href="https://github.com/Aniket-Patil-2196/RuraMind-Ai_Tutor" target="_blank">GitHub</a>
 </p><br>
 <p>======================</p><br>
 
-<h4>📍 Indigo Plateau – Pokédex Portfolio</h4><br>
+<h4>📍 TypeLeague</h4><br>
 <p>
-    The ultimate destination — your very own Pokédex-style portfolio! A legendary interface that showcases your journey, skills, and strengths as a digital trainer.
+    A competitive typing platform where users create communities, join daily challenges, track WPM and accuracy, and earn XP on global and group leaderboards.
     <br><br>
-    <b>Tech Used:</b> HTML, CSS, JavaScript, SVG<br>
-    <b>Learned:</b> Theming, icon integration, creative layout design
+    <b>Tech Used:</b> MongoDB, Express, React, Node.js<br>
+    <b>Links:</b> <a href="https://type-league-gamma.vercel.app" target="_blank">Live</a> | <a href="https://github.com/Aniket-Patil-2196/TypeLeague" target="_blank">GitHub</a>
+</p><br>
+<p>======================</p><br>
+
+<h4>📍 IEDC TKIET</h4><br>
+<p>
+    Official web platform of the Innovation and Entrepreneurship Development Cell (IEDC), TKIET — featuring events, announcements, and student innovation activities.
+    <br><br>
+    <b>Tech Used:</b> Next.js, TypeScript, Three.js, MongoDB<br>
+    <b>Links:</b> <a href="https://iedc-tkiet.vercel.app" target="_blank">Live</a> | <a href="https://github.com/Aniket-Patil-2196/iedc-tkiet" target="_blank">GitHub</a>
 </p><br>
 <p>======================</p><br>
 `,
     leftCont: `<p><b>Projects :</b></p>
                     <div class="proj-cont">
-                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> TIC-TAC-TOE</div>
-                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> Rock-Paper-Scissor</div>
-                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> Currency Converter</div>
-                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> Music Player</div>
-                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> Pokédex-Portfolio</div>
+                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> MediaSentry</div>
+                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> FloodGuard-App</div>
+                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> DeepShild</div>
+                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> RuraMind-Ai_Tutor</div>
+                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> TypeLeague</div>
+                        <div class="proj"><img src="assets/img/pokeball.png" alt="pokeball"> IEDC TKIET</div>
                     </div>`
   },
   Contacts: {

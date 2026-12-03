@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11221b"/>
+      <stop offset="100%" stop-color="#1e2a1f"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#4CAF50" stroke-opacity="0.14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <!-- Open book / tutor screen -->
+  <path d="M210 115 Q265 100 320 122 Q375 100 430 115 V225 Q375 210 320 232 Q265 210 210 225 Z" fill="#182e23" stroke="#4CAF50" stroke-width="3"/>
+  <line x1="320" y1="122" x2="320" y2="232" stroke="#4CAF50" stroke-width="3"/>
+  <!-- Text lines & mic node -->
+  <line x1="232" y1="148" x2="296" y2="148" stroke="#a7f3d0" stroke-width="4" stroke-linecap="round"/>
+  <line x1="232" y1="170" x2="288" y2="170" stroke="#a7f3d0" stroke-width="4" stroke-linecap="round"/>
+  <line x1="232" y1="192" x2="280" y2="192" stroke="#4CAF50" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="376" cy="166" r="24" fill="#4CAF50" fill-opacity="0.2" stroke="#fbbf24" stroke-width="3"/>
+  <rect x="370" y="153" width="12" height="18" rx="6" fill="#fbbf24"/>
+  <path d="M364 168 A12 12 0 0 0 388 168" fill="none" stroke="#fbbf24" stroke-width="3"/>
+  <!-- Title & badges -->
+  <text x="320" y="52" text-anchor="middle" fill="#4CAF50" font-family="monospace" font-size="24" font-weight="bold">RURAMIND AI TUTOR</text>
+  <g font-family="monospace" font-size="14" font-weight="bold">
+    <rect x="115" y="286" width="116" height="30" rx="6" fill="#2c2c2c" stroke="#fbbf24" stroke-width="2"/>
+    <text x="173" y="306" text-anchor="middle" fill="#fff">JavaScript</text>
+    <rect x="247" y="286" width="112" height="30" rx="6" fill="#2c2c2c" stroke="#4CAF50" stroke-width="2"/>
+    <text x="303" y="306" text-anchor="middle" fill="#4CAF50">Voice AI</text>
+    <rect x="375" y="286" width="150" height="30" rx="6" fill="#2c2c2c" stroke="#4CAF50" stroke-width="2"/>
+    <text x="450" y="306" text-anchor="middle" fill="#fff">Multilingual</text>
+  </g>
+</svg>
